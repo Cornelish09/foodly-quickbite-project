@@ -1,0 +1,74 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# local env files / secrets
+.env
+.env.local
+.env.*.local
+.env*.local
+foodly-ai-backend/.env
+foodly-ai-backend/.env.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# firebase service account / secret
+secrets/
+serviceAccountKey.json
+**/serviceAccountKey.json
+
+# python virtual environment
+.venv/
+foodly-ai-backend/.venv/
+
+# python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# dataset besar
+data/*.xlsx
+data/*.csv
+*.xlsx
+*.csv
+
+# AI / embedding / model cache
+embedding_cache/
+foodly-ai-backend/embedding_cache/
+.cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
